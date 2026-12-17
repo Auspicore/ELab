@@ -1,6 +1,6 @@
 # ELab Release History
 
-[简体中文](#zh-cn) · [Product overview](README.md) · [GitHub Releases](https://github.com/Auspicore/ELab/releases)
+[简体中文](#zh-cn) · [Product overview](README.en.md) · [GitHub Releases](https://github.com/Auspicore/ELab/releases)
 
 ## Documentation v1.1.0 — Workflows and first experiment
 

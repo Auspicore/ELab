@@ -1,6 +1,6 @@
 # Download ELab
 
-[简体中文](#zh-cn) · [Product overview](../README.md)
+[简体中文](#zh-cn) · [Product overview](../README.en.md)
 
 Windows, Linux, and macOS releases are in preparation. Public desktop packages are pending. [GitHub Releases](https://github.com/Auspicore/ELab/releases)
 

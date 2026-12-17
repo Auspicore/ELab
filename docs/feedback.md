@@ -1,6 +1,6 @@
 # Feedback and licensing
 
-[简体中文](#zh-cn) · [Product overview](../README.md)
+[简体中文](#zh-cn) · [Product overview](../README.en.md)
 
 Choose **Bug report** to report a problem or **Feature request** to make a suggestion. [Open the issue chooser](https://github.com/Auspicore/ELab/issues/new/choose)
 

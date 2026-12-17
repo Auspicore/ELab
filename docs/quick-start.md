@@ -1,6 +1,6 @@
 # Your first ELab experiment
 
-[简体中文](#zh-cn) · [Product overview](../README.md) · [Download status](download.md)
+[简体中文](#zh-cn) · [Product overview](../README.en.md) · [Download status](download.md)
 
 Once ELab is running, open the **Case Library**. Select the three-phase induction motor control and fault diagnosis case (**三相异步电动机智能控制与故障诊断**), then choose **Create project from case** to make an editable copy.
 

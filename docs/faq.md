@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-[简体中文](#zh-cn) · [Product overview](../README.md)
+[简体中文](#zh-cn) · [Product overview](../README.en.md)
 
 ### Can I download ELab now?
 
